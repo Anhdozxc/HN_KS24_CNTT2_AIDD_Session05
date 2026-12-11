@@ -1,0 +1,9 @@
+node_modules/
+dist/
+starter-booking-app/node_modules/
+starter-booking-app/dist/
+starter-booking-app/server/data.db
+*.db
+.env
+.env.*
+*.log
